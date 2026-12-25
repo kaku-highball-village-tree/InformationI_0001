@@ -5,4 +5,6 @@ function main(): void {
     stdout.write(`Hello, world!!${EOL}`);
 }
 
-main();
+if (require.main === module) {
+    main();
+}
