@@ -1,8 +1,8 @@
 using System;
 
-class Program
+internal static class Program
 {
-    static int Main()
+    private static int Main()
     {
         Console.WriteLine("Hello, world!!");
         return 0;
